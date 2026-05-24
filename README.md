@@ -45,6 +45,12 @@ Ejecutar los scripts en este orden:
 
 El archivo `06_baja_logica.js` se incluye como ejemplo de actualización para baja lógica.
 
+Aplicación de scripts en MongoDB
+
+Los scripts de creación de colecciones, inserción de documentos y baja lógica fueron ejecutados utilizando MongoDB Compass mediante la consola MongoDB Shell (mongosh), conectada al cluster Cloud desplegado en MongoDB Atlas.
+
+Las operaciones insertMany, updateOne y createCollection fueron utilizadas para realizar la carga inicial de datos y las pruebas correspondientes del sistema.
+
 ## Decisiones técnicas
 
 El modelo combina Linking y Embedding:

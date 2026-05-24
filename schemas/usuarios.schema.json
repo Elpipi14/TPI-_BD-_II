@@ -1,0 +1,21 @@
+{
+  "coleccion": "usuarios",
+  "descripcion": "Almacena clientes y administradores del sistema.",
+  "estructura": {
+    "_id": "ObjectId",
+    "nombre": "String",
+    "apellido": "String",
+    "email": "String",
+    "telefono": "String",
+    "rol": "String: cliente | administrador",
+    "direccion": {
+      "calle": "String",
+      "numero": "Number",
+      "ciudad": "String"
+    },
+    "activo": "Boolean",
+    "deletedAt": "Date | null",
+    "createdAt": "Date",
+    "updatedAt": "Date"
+  }
+}

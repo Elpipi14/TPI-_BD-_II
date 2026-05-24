@@ -1,0 +1,26 @@
+{
+  "coleccion": "pedidos",
+  "descripcion": "Registra pedidos realizados por usuarios, incluyendo una copia histórica de los productos comprados.",
+  "estructura": {
+    "_id": "ObjectId",
+    "usuarioId": "ObjectId -> usuarios._id",
+    "items": [
+      {
+        "productoId": "ObjectId -> productos._id",
+        "nombre": "String",
+        "tipoVenta": "String",
+        "cantidad": "Number",
+        "unidad": "String",
+        "precioUnitario": "Number",
+        "subtotal": "Number"
+      }
+    ],
+    "total": "Number",
+    "estado": "String: pendiente | en_preparacion | listo | entregado | cancelado",
+    "metodoPago": "String: efectivo | transferencia | debito | credito | qr",
+    "activo": "Boolean",
+    "deletedAt": "Date | null",
+    "createdAt": "Date",
+    "updatedAt": "Date"
+  }
+}

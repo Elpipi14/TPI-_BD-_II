@@ -1,0 +1,19 @@
+{
+  "coleccion": "productos",
+  "descripcion": "Almacena productos disponibles para la venta.",
+  "estructura": {
+    "_id": "ObjectId",
+    "nombre": "String",
+    "descripcion": "String",
+    "categoriaId": "ObjectId -> categorias._id",
+    "tipoVenta": "String: unidad | peso",
+    "unidadMedida": "String: unidad | kg",
+    "precio": "Number",
+    "stock": "Number",
+    "disponible": "Boolean",
+    "activo": "Boolean",
+    "deletedAt": "Date | null",
+    "createdAt": "Date",
+    "updatedAt": "Date"
+  }
+}

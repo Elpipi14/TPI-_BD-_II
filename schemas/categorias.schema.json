@@ -1,0 +1,13 @@
+{
+  "coleccion": "categorias",
+  "descripcion": "Agrupa productos gastronómicos según su tipo de venta o clasificación.",
+  "estructura": {
+    "_id": "ObjectId",
+    "nombre": "String",
+    "descripcion": "String",
+    "activa": "Boolean",
+    "deletedAt": "Date | null",
+    "createdAt": "Date",
+    "updatedAt": "Date"
+  }
+}
